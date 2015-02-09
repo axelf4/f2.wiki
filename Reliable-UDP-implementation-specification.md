@@ -1,4 +1,4 @@
-The implementation follows a pure NAK-based approach.
+The implementation follows a pure NAK-based approach. No flow or congestion control at the moment.
 
 When the server sends a packet it sets the sequence number that is located in the end. If the packet is reliable it is stored at the index of the sequence number in an array.
 
