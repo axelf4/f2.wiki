@@ -5,7 +5,7 @@ When the server sends a packet it sets the sequence number that is located in th
 If the client received a packet it first checks the sequence number. If it equals 0 then it's an unreliable packet - just handle it and continue. Otherwise, if it's not a NAK or a ping, the sequence number is compared against the last received packet's. If it is newer/more recent then mark every sequence number between the last and the just received as missing. Update the last received number and mark the packet as received.  
 Then, til a packet has been received, send NAK:s to the server with the sequence number of the missing packet.
 
-If the server receives a NAK-packet then it just resends the packet as in the array of sent packets. If all packets sent to the client get lost, then there would be no chance of telling if a packet was sent. Pings solve this problem by consisting of the sequence number of the last sent packet.
+If the server receives a NAK-packet then it just resends the packet as in the array of sent packets. If all packets sent to the client get lost, then there would be no chance of telling if a packet was sent. Pings solve this problem by consisting of the sequence number of the last sent packet. They are also used for calculating RTT (Round Trip Time).
 
 ###Footer Format
 Packets end with a footer.
