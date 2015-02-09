@@ -9,4 +9,4 @@ Packets end with a footer.
     |        Sequence number        |
     +-------------------------------+
 ```
- * **Sequence numbers**: (16) range from 1 to 2<sup>16</sup>-3. If a sequence number equals 0 it is considered unreliable, 2<sup>16</sup>-1, a NAK and 2<sup>16</sup>-2, a ping.
+ * **Sequence number**: (16) ranges from 1 to 2<sup>16</sup>-3. If a sequence number equals 0 it is considered unreliable, 2<sup>16</sup>-1, a NAK and 2<sup>16</sup>-2, a ping.
